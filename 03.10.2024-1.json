@@ -1,0 +1,25 @@
+{
+    "name": "Gwendolyn Ball",
+    "age": 4,
+    "address": {
+        "street": "Nicholas Stravenue",
+        "city": "Walkershire",
+        "state": "Hawaii",
+        "zip": "56045"
+    },
+    "contact": {
+        "phone": "(898)273-2948x798",
+        "servicePhone": "800200767"
+    },
+    "birthday": "2021-31-01",
+    "ip": "81.104.109.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Eye cover situation perhaps authority trade. Throw audience few customer. Name concern however billion real.",
+        "bio": "Allow option establish reduce clear smile. Four remain exactly result difference around. Easy easy according answer."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
