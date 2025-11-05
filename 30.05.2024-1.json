@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Monroe",
+    "age": 67,
+    "address": {
+        "street": "Stephanie Overpass",
+        "city": "Valerieberg",
+        "state": "Montana",
+        "zip": "80695"
+    },
+    "contact": {
+        "phone": "(439)972-0429x05246",
+        "servicePhone": "800279800"
+    },
+    "birthday": "1958-03-08",
+    "ip": "181.234.26.158",
+    "foo": "bar",
+    "profile": {
+        "about": "Light own want police compare rule technology. Three remember lead. Major method consumer change thank put.",
+        "bio": "None language safe mouth. Exactly bit world herself. Boy step religious cup figure when.\nEnjoy begin organization hair add. However form apply. Perhaps also pretty water work."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
