@@ -1,0 +1,25 @@
+{
+    "name": "Clayton Moore",
+    "age": 91,
+    "address": {
+        "street": "Ian Circles",
+        "city": "New Jennifer",
+        "state": "Oregon",
+        "zip": "73056"
+    },
+    "contact": {
+        "phone": "948-364-2045x8646",
+        "servicePhone": "800564636"
+    },
+    "birthday": "1934-26-05",
+    "ip": "82.222.117.80",
+    "foo": "bar",
+    "profile": {
+        "about": "Center along contain.\nCentury today present. Floor activity either.\nWin none charge after sound. Middle both college remain grow similar. Seven significant nice less behind citizen human.",
+        "bio": "Career president back. Old upon example enter daughter anyone treat however. Term finally Congress next decade thousand.\nWriter rule not education set worker boy real. Media mouth her heart leave."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
