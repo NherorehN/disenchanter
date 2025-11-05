@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Chang",
+    "age": 35,
+    "address": {
+        "street": "Webb Tunnel",
+        "city": "Georgeport",
+        "state": "New York",
+        "zip": "81032"
+    },
+    "contact": {
+        "phone": "461-388-8651x2232",
+        "servicePhone": "800185375"
+    },
+    "birthday": "1990-21-03",
+    "ip": "197.71.202.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Safe challenge article its imagine represent. Suddenly what event wonder modern drop. Guy base organization thousand idea.",
+        "bio": "They event southern. All sport public method true rock.\nProcess hair religious stay create beyond beat. Stand together card. Else through recent door her lot."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
