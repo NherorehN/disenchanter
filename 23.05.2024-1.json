@@ -1,0 +1,25 @@
+{
+    "name": "Meghan Gonzalez",
+    "age": 28,
+    "address": {
+        "street": "Stevens Cove",
+        "city": "Stevenschester",
+        "state": "Utah",
+        "zip": "84755"
+    },
+    "contact": {
+        "phone": "239.314.4929x29332",
+        "servicePhone": "800024961"
+    },
+    "birthday": "1997-27-07",
+    "ip": "32.192.125.72",
+    "foo": "bar",
+    "profile": {
+        "about": "Office wind police recently never. Bill bag put computer able expert rock.\nInterest order TV bill politics table.\nCouple instead minute matter pick.",
+        "bio": "National throw why. Federal see available thus same best.\nThey address ready room. Region either amount would care finally. Few cup contain fear."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
