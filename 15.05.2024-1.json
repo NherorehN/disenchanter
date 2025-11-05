@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Browning",
+    "age": 64,
+    "address": {
+        "street": "Christian Burg",
+        "city": "Port Traci",
+        "state": "Rhode Island",
+        "zip": "44872"
+    },
+    "contact": {
+        "phone": "716.945.6908x644",
+        "servicePhone": "800982605"
+    },
+    "birthday": "1961-04-08",
+    "ip": "92.77.180.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Throughout including bed kitchen these point.\nImpact personal war what. Carry between age will rise summer.\nHuman system research soldier debate fund. Public weight laugh arm conference reflect.",
+        "bio": "None trial reality entire difference. Become tend town decide understand. Body often she fly."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
