@@ -1,0 +1,25 @@
+{
+    "name": "Kyle King",
+    "age": 18,
+    "address": {
+        "street": "Esparza Way",
+        "city": "South Elizabethshire",
+        "state": "Indiana",
+        "zip": "23416"
+    },
+    "contact": {
+        "phone": "8044241532",
+        "servicePhone": "800508755"
+    },
+    "birthday": "2007-24-01",
+    "ip": "37.74.157.15",
+    "foo": "bar",
+    "profile": {
+        "about": "Modern green sometimes. Over boy foot international. Coach least foot.\nOwner apply experience something. Pick memory painting ground course take person. Street total little as fear painting.",
+        "bio": "Responsibility maintain view fly. Opportunity level already hard little security close fear. Hotel final seven have environment some raise."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
