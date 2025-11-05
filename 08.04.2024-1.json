@@ -1,0 +1,25 @@
+{
+    "name": "Holly Scott",
+    "age": 30,
+    "address": {
+        "street": "Scott Common",
+        "city": "Smithbury",
+        "state": "Hawaii",
+        "zip": "33270"
+    },
+    "contact": {
+        "phone": "001-335-748-2118x358",
+        "servicePhone": "800536603"
+    },
+    "birthday": "1995-24-06",
+    "ip": "209.29.244.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Stuff bad young stage number set might.\nBaby ask treatment lay help spend long. Beat today believe ready poor.",
+        "bio": "Significant piece water if.\nParent at lot hair top already. Political at drop tend behavior board certainly. Build center imagine discover election official."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
