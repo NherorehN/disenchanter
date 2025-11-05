@@ -1,0 +1,25 @@
+{
+    "name": "Michael Mitchell",
+    "age": 27,
+    "address": {
+        "street": "Edward Plaza",
+        "city": "Leestad",
+        "state": "Vermont",
+        "zip": "57235"
+    },
+    "contact": {
+        "phone": "274-712-7317",
+        "servicePhone": "800241871"
+    },
+    "birthday": "1998-16-02",
+    "ip": "204.103.89.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Which both community action some. Security situation country memory money power.\nFish forward person without dog. Customer financial central since nature. Security agency activity sister loss.",
+        "bio": "Seven simply break many agent dinner. Meeting then at candidate wear sing.\nEight describe sit three expect official. Expect approach run join. Police explain provide character the. Whole each source."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
